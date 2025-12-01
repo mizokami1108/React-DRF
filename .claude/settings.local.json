@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "Bash(django-admin startproject:*)",
+      "Bash(source:*)",
+      "Bash(venv/Scripts/python.exe -m django startproject:*)",
+      "Bash(mkdir:*)",
+      "Bash(mv:*)",
+      "Bash(venv/Scripts/python.exe manage.py startapp:*)",
+      "Bash(rm:*)",
+      "Bash(venv/Scripts/python.exe manage.py makemigrations:*)",
+      "Bash(venv/Scripts/python.exe manage.py migrate:*)",
+      "Bash(venv/Scripts/python.exe manage.py createsuperuser:*)",
+      "Bash(npm install:*)"
+    ],
+    "deny": []
+  }
+}
